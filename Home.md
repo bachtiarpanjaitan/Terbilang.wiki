@@ -1,6 +1,6 @@
 # Bataxdev.jar
 ### Cara menggunakan untuk Android Studio
-1. Download file .jar dari link berikut: [Bataxdev.jar](https://drive.google.com/open?id=0B0nwoK_Ux33ULVpKOU1GQXk1bXM),
+1. Download file .jar dari link berikut: [Batax.jar](https://drive.google.com/open?id=0B0nwoK_Ux33UWU5qaVVrQmhMYWs)
 2. Pindahkan Bataxdev.jar ke folder lib project anda.
 3. Include Bataxdev.jar ke depedencies project.
 4. Import library dengan cara `import Bataxdev.Terbilang;`.
